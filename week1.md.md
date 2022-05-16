@@ -1,4 +1,7 @@
 # 第一周
+
+## 理論
+
 系統軟體(system software):給程式設計師用的軟體 
 
 系統程式設計(system programming):系統相關的程式設計,eg:作業系統、電腦系統 
@@ -12,9 +15,9 @@ gcc 為本學期用的編譯器
 支援**c,c++**,java,go.....(c,c++為大宗)
 
 支援處理器:x86,arm,RISC-V
-# gcc執行方法
+## gcc執行方法
 
-## 直接編譯連結
+### 直接編譯連結
 
 ```
 $ gcc main.c sum.c -o run
@@ -28,7 +31,7 @@ $ gcc -S main.c -o main.s
 $ gcc -S sum.c -o sum.s
 ```
 
-## 組譯後連結
+### 組譯後連結
 
 ```
 $ gcc main.c sum.s -o run
@@ -36,14 +39,14 @@ $ ./run
 sum(10)=55
 ```
 
-## 產生目的檔(只編譯不輸出，產出二進為檔)
+### 產生目的檔(只編譯不輸出，產出二進為檔)
 
 ```
 $ gcc -c sum.c -o sum.o
 $ gcc -c main.c -o main.o
 ```
 
-## 連結目的檔
+### 連結目的檔
 
 ```
 $ gcc main.o sum.o -o run
