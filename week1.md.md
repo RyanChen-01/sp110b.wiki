@@ -16,6 +16,8 @@ gcc 為本學期用的編譯器
 
 支援處理器:x86,arm,RISC-V
 
+組譯方式為兩階段
+
 ## gcc 語法(c++則把gcc改g++即可)
 
 ```
@@ -59,5 +61,21 @@ $ gcc -c main.c -o main.o
 $ gcc main.o sum.o -o run
 $ ./run
 ```
+## gdb(除錯器)
 
+### 用法
+
+```
+$ gcc -g fact.c -o fact.o
+$ gdb fact.o
+```
+
+### gdb 指令
+
+```
+r: run
+n: next  (空白也行)
+p: print (p x=1 會把 x 設成 1 後再印出)
+b:break
+```
 
