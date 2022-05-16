@@ -12,5 +12,42 @@ gcc 為本學期用的編譯器
 支援**c,c++**,java,go.....(c,c++為大宗)
 
 支援處理器:x86,arm,RISC-V
+# gcc執行方法
+
+## 直接編譯連結
+
+```
+$ gcc main.c sum.c -o run
+$ ./run
+```
+
+## 產生組合語言
+
+```
+$ gcc -S main.c -o main.s
+$ gcc -S sum.c -o sum.s
+```
+
+## 組譯後連結
+
+```
+$ gcc main.c sum.s -o run
+$ ./run
+sum(10)=55
+```
+
+## 產生目的檔(只編譯不輸出，產出二進為檔)
+
+```
+$ gcc -c sum.c -o sum.o
+$ gcc -c main.c -o main.o
+```
+
+## 連結目的檔
+
+```
+$ gcc main.o sum.o -o run
+$ ./run
+```
 
 
