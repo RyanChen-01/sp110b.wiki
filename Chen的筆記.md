@@ -7,3 +7,7 @@
 [week3](week3.md)
 
 [week4](week4.md)
+
+習題:
+
+[習題1](hw.md)
