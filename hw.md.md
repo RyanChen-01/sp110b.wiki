@@ -147,6 +147,7 @@ void parse() {
 }
 ```
 ## 執行結果:
+```
 s=0;
 i=1;
 do {
@@ -235,3 +236,4 @@ t10 = t8 < t9
 if not t10 goto L1
 goto L0
 (L1)
+```
