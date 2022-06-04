@@ -1,7 +1,7 @@
-*[第一周](week1.md)
+[week1](week1.md)
 
-*[第二周](week2.md)
+[week2](week2.md)
 
-*[第三周](week3.md)
+[week3](week3.md)
 
-*[第四周](week4.md)
+[week4](week4.md)
