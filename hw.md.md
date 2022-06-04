@@ -1,4 +1,13 @@
 # 在編譯器加上 do ... while 語法的程式碼
+## 規則:
+```
+s=0;
+i=1;
+do {
+  s = s + i;
+  i = i + 1;
+} while (i < 10);
+```
 ## 程式碼
 ```cpp
 #include <assert.h>
