@@ -8,6 +8,8 @@
 
 [week4](week4.md)
 
+[week5](week5.md)
+
 習題:
 
 [習題1](hw.md)
