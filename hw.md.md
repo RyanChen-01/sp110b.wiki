@@ -246,3 +246,4 @@ if not t10 goto L1
 goto L0
 (L1)
 ```
+註:修改自老師c3a compiler
