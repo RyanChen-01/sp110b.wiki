@@ -2,4 +2,5 @@
 ##### 上課投影片:https://www.slideshare.net/ccckmit/7-73472909
 ##### 上課投影片:https://www.slideshare.net/ccckmit/8-73472916
 ##### 上課投影片:https://www.slideshare.net/ccckmit/9-73472922
-##### gcc c6 -s test/hello.c 中 -s 會印出編譯的過程
+##### gcc c6 -s test/hello.c 中 -s 會印出編譯的過程，也就是每行程式碼的組合語言
+##### gcc c6 -d test/hello.c 中 -d 會印出整個執行過程，但不會有原始碼
