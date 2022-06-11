@@ -6,7 +6,7 @@
 ## web server 的運作圖示
 ![](https://github.com/RyanChen-01/sp110b/blob/master/sp%20img/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-06-11%20232649.png)
 
-出處:https://developer.mozilla.org/zh-TW/docs/Learn/Common_questions/What_is_a_web_server
+圖片出處:https://developer.mozilla.org/zh-TW/docs/Learn/Common_questions/What_is_a_web_server
 ## 前置作業
 需先下載chrome的擴充套件(https://goo.gl/q1cENI)
 ## 接者
