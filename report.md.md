@@ -251,5 +251,6 @@ document.addEventListener('DOMContentLoaded', () =>  {
 ![](https://github.com/RyanChen-01/sp110b/blob/master/sp%20img/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%20(42).png)
 ## 遇到的問題
 1.這擴充套件雖然方便，但目前我真的無法在關閉套件的狀況下，再度開啟(有幾次成功，後來都失敗)
+
 2.本來還想在用這樣的方式讓手機連上，用這樣的方式讓手機連上(上面的鏈結裡面有教)，但這個擴充套件好像有改版，沒找到可用的
 ### 程式碼參考自:https://github.com/kubowania/2048
