@@ -251,3 +251,4 @@ document.addEventListener('DOMContentLoaded', () =>  {
 ![](https://github.com/RyanChen-01/sp110b/blob/master/sp%20img/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%20(42).png)
 ## 遇到的問題
 這擴充套件雖然方便，但目前我真的無法在關閉套件的狀況之下再開啟伺服器
+### 程式碼參考自:https://github.com/kubowania/2048
