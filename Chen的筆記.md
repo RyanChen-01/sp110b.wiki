@@ -1,4 +1,4 @@
-筆記:
+[筆記](note.md):
 
 [week1](week1.md)
 
