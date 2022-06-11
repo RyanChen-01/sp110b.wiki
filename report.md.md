@@ -6,7 +6,7 @@
 ## 前置作業
 需先下載chrome的擴充套件(https://goo.gl/q1cENI)
 ## 接者
-將想要的網站改index的檔名，因為這個擴充套件可以直接讀取
+將想要的網站改index的檔名，這個擴充套件可以直接讀取
 ## 程式碼(2048的部分)
 ```
 document.addEventListener('DOMContentLoaded', () =>  {
