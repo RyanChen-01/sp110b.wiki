@@ -248,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () =>  {
   })
 ```
 ## 結果
-![](https://github.com/RyanChen-01/sp110b/blob/master/sp%20img/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%20(42).png)
+![](https://github.com/RyanChen-01/sp110b/blob/master/sp%20img/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%20(44).png)
 ## 遇到的問題
 1.這擴充套件雖然方便，但目前我真的無法在關閉套件的狀況下，再度開啟(啟用背景執行後，有幾次成功，但後來都失敗)
 
