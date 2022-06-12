@@ -1,4 +1,5 @@
 ## 老師提供的學習網站:https://cs.lmu.edu/~ray/notes/gasexamples/
+組合語言好難
 ## 組合語言
 不好學，需要工具
 
