@@ -1,7 +1,7 @@
 ## 老師提供的學習網站:https://cs.lmu.edu/~ray/notes/gasexamples/
 
 ## 組合語言
-不好學，需要工具
+不好學，需要工具(簡單說，就是組合語言好難....)
 
 第1號檔案在unix和linux裡面都是標準輸出
 
