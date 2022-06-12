@@ -1,5 +1,5 @@
 # 為 c6 編譯器加上 do ... while 語法的程式碼
-```cpp
+```
 #include <stdio.h>
 
 int main()
