@@ -35,4 +35,4 @@ int main() {
 [root@localhost jit]# ./jitPlus3
 plus3(5) = 8
 ```
-## 修改字老師給的範例
+## 修改字老師給的[範例](https://gitlab.com/ccc110/sp/-/blob/master/06-obj/02-jit/03-objdump/jitAdd.c)
