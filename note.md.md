@@ -12,6 +12,6 @@
 
 
 
-week7 to week17 all practice exercise
+week11 to week17 all practice exercise
 
 [week18](week18.md)
